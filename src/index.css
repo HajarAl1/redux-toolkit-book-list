@@ -1,0 +1,88 @@
+/* 1. La page */
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: system-ui, "Segoe UI", sans-serif;
+}
+
+#root {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 24px;
+  color: #475569;
+}
+
+/* 2. Le formulaire */
+form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* 3. La liste */
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+  border-top: 1px solid #e2e8f0;
+}
+
+li span {
+  flex: 1;
+}
+
+.lu {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+/* 4. Les boutons */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0f766e;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+button.supprimer {
+  background: #dc2626;
+}
+
+button.supprimer:hover {
+  background: #b91c1c;
+}
